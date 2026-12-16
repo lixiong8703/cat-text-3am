@@ -1,12 +1,12 @@
 // The Funniest One-Line Text From Your Cat at 3 A.M. — make.fun entry.
-// Zero dependencies, no network. Writes one line (103 characters) to
+// Zero dependencies, no network. Writes one line (107 characters) to
 // $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), no trailing
 // newline, so the file is exactly one line.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY: string =
-  "bad news: i stepped on your phone and liked your ex's photo. i tried to unlike it and now i follow them";
+  "3am bad news: i stepped on your phone and liked your ex's photo. i tried to unlike it and now i follow them";
 
 // Gate self-check: exactly one line, 1-120 code points, not only whitespace,
 // no control characters, no leading/trailing whitespace. Hardened in round 2:
